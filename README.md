@@ -17,7 +17,8 @@ My goal is to turn emerging technology into reliable tools that solve real probl
 ## Selected Work
 
 | Project | Description | Focus |
-| --- | --- | --- |\n| [MpayNakp.net](https://mpaynakp.net) | Project website. | `Web` |
+| --- | --- | --- |
+| [MpayNakp.net](https://mpaynakp.net) | Project website. | `Web` |
 | [Apartment Management System AI Integration](https://github.com/btatongk/Apartment-Management-System-Ai-Integration) | A microservice-based property management platform with AI-assisted search, maintenance analysis, and operational automation. | `.NET` · `C#` · `Docker` · `AI Integration` |
 | [Cloud RAG Performance](https://github.com/btatongk/Cloud-Rag-Performance) | A performance and reliability study comparing Neural RAG and Internet RAG approaches on AWS infrastructure. | `Python` · `RAG` · `AWS` · `Evaluation` |
 
