@@ -36,5 +36,5 @@ My goal is to turn emerging technology into reliable tools that solve real probl
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=btatongk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=btatongk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=btatongk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
