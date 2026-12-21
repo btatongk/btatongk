@@ -18,7 +18,7 @@ My goal is to turn emerging technology into reliable tools that solve real probl
 
 | Project | Description | Focus |
 | --- | --- | --- |
-| [MpayNkap.net](https://github.com/btatongk/MPayNkap.Net) | Provider-agnostic .NET financial infrastructure SDK for African payment ecosystems. | `Web` |
+| [PayNkap.Net](https://github.com/btatongk/MPayNkap.Net) | Provider-agnostic .NET building blocks for African payment integrations, including normalized provider contracts, capability discovery, payment and refund operations, a demo provider, and smoke-tested examples. | `.NET 10` · `C#` · `Payment SDK` |
 | [Apartment Management System AI Integration](https://github.com/btatongk/Apartment-Management-System-Ai-Integration) | A microservice-based property management platform with AI-assisted search, maintenance analysis, and operational automation. | `.NET` · `C#` · `Docker` · `AI Integration` |
 | [Cloud RAG Performance](https://github.com/btatongk/Cloud-Rag-Performance) | A performance and reliability study comparing Neural RAG and Internet RAG approaches on AWS infrastructure. | `Python` · `RAG` · `AWS` · `Evaluation` |
 
@@ -29,7 +29,7 @@ My goal is to turn emerging technology into reliable tools that solve real probl
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Docker-249D7ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
