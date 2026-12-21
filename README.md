@@ -1,49 +1,40 @@
-<h3 align="center">Welcome to my GitHub profile 👋</h3>
+# Hi, I'm **btatongk** 👋
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/btatongk?label=Followers&style=social" alt="GitHub followers" />
-  <img src="https://visitor-badge.laoca.ch/badge?page_id=btatongk.btatongk" alt="Profile views" />
-</p>
+**Software developer building practical, production-minded intelligent systems.**
 
----
+I’m evolving from traditional software development into modern application engineering, combining strong software fundamentals with large language models, retrieval-augmented generation, cloud architecture, and data-driven evaluation.
 
-## About Me
+My goal is to turn emerging technology into reliable tools that solve real problems.
 
-I’m a software developer interested in AI-driven products, large language models, retrieval-augmented generation, and cloud-native solutions. I enjoy turning technical ideas into practical tools and [...]
+## What I’m Working On
 
-- 🔍 Building AI-powered search and automation systems
-- ☁️ Exploring cloud architectures and scalable deployments
-- 🤖 Experimenting with LLMs, RAG pipelines, and evaluation workflows
-- 📊 Turning data and models into useful, real-world insights
+- Building LLM-powered products and automation workflows
+- Designing RAG systems that retrieve, reason, and deliver useful answers
+- Creating cloud-native, containerized applications
+- Evaluating model quality, performance, and practical reliability
+- Connecting frontend experiences with scalable backend services
 
-## Featured Projects
+## Selected Work
 
 | Project | Description | Focus |
 | --- | --- | --- |
-| [Apartment Management System AI Integration](https://github.com/btatongk/Apartment-Management-System-Ai-Integration) | AI-assisted apartment operations, semantic search, maintenance analysis, and automation for property management | AI + Operations |
-| [Cloud RAG Performance](https://github.com/btatongk/Cloud-Rag-Performance) | Evaluating Neural RAG and Internet RAG performance on AWS infrastructure | RAG + Cloud |
-| [More projects coming soon](https://github.com/btatongk) | Constantly exploring new ideas, tools, and practical AI applications | Research + Experimentation |
+| [Apartment Management System AI Integration](https://github.com/btatongk/Apartment-Management-System-Ai-Integration) | A microservice-based property management platform with AI-assisted search, maintenance analysis, and operational automation. | `.NET` · `C#` · `Docker` · `AI Integration` |
+| [Cloud RAG Performance](https://github.com/btatongk/Cloud-Rag-Performance) | A performance and reliability study comparing Neural RAG and Internet RAG approaches on AWS infrastructure. | `Python` · `RAG` · `AWS` · `Evaluation` |
 
-## Tech Stack
+## Core Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LLM-OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/.NET%20C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET C#" />
 </p>
 
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=btatongk&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-</p>
-
----
-
-<p align="center">
-  <i>Always learning, building, and shipping ideas that solve real problems.</i>
+  <img src="https://github-readme-stats.vercel.app/api?username=btatongk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=btatongk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
