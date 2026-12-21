@@ -18,7 +18,7 @@ My goal is to turn emerging technology into reliable tools that solve real probl
 
 | Project | Description | Focus |
 | --- | --- | --- |
-| [MpayNkap.net](https://github.com/btatongk/MPayNkap.Net) | Project website. | `Web` |
+| [MpayNkap.net](https://github.com/btatongk/MPayNkap.Net) | Provider-agnostic .NET financial infrastructure SDK for African payment ecosystems. | `Web` |
 | [Apartment Management System AI Integration](https://github.com/btatongk/Apartment-Management-System-Ai-Integration) | A microservice-based property management platform with AI-assisted search, maintenance analysis, and operational automation. | `.NET` · `C#` · `Docker` · `AI Integration` |
 | [Cloud RAG Performance](https://github.com/btatongk/Cloud-Rag-Performance) | A performance and reliability study comparing Neural RAG and Internet RAG approaches on AWS infrastructure. | `Python` · `RAG` · `AWS` · `Evaluation` |
 
